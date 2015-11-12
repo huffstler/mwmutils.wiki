@@ -1,1 +1,1 @@
-[Back to ToC](https://github.com/huffstler/mwmutils)
+[Back to ToC](https://github.com/huffstler/mwmutils/wiki)
